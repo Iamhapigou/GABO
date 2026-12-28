@@ -1,5 +1,4 @@
 # GABO
-## Code Availability
 
 This repository provides a preliminary release of GABO
 (Graph-Attention Bayesian Optimization), including data
