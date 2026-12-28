@@ -1,0 +1,4 @@
+{
+  "f2attack_attention_model": "models/f2attack/joint_attention_imdb.pt",
+  "f2attack_bert_embeddings": "embeddings/bert_768d.txt"
+}

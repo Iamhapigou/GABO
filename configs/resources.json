@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "resource_root": "../resources",
+  "glove": "embeddings/glove.6B.200d.txt",
+  "counter_fitted": "embeddings/counter-fitted-vectors.txt",
+  "synonyms": "synonyms/mat.txt",
+  "use_model": "use/universal-sentence-encoder-4",
+  "tfhub_cache": "cache/tfhub",
+  "nltk_data": "nltk_data",
+  "attention_model": "models/bert-base-uncased",
+  "datasets": {
+    "ag": {"task": "classification", "nclasses": 4, "path": "datasets/ag"},
+    "imdb": {"task": "classification", "nclasses": 2, "path": "datasets/imdb"},
+    "mr": {"task": "classification", "nclasses": 2, "path": "datasets/mr"},
+    "sst2": {"task": "classification", "nclasses": 2, "path": "datasets/sst2"},
+    "yahoo": {"task": "classification", "nclasses": 10, "path": "datasets/yahoo"},
+    "yelp": {"task": "classification", "nclasses": 2, "path": "datasets/yelp"},
+    "snli": {"task": "nli", "nclasses": 3, "path": "datasets/snli"},
+    "mnli": {"task": "nli", "nclasses": 3, "path": "datasets/mnli_matched", "model_key": "mnli"},
+    "mnli_matched": {"task": "nli", "nclasses": 3, "path": "datasets/mnli_matched", "model_key": "mnli"},
+    "mnli_mismatched": {"task": "nli", "nclasses": 3, "path": "datasets/mnli_mismatched", "model_key": "mnli"}
+  },
+  "models": {
+    "bert": {
+      "ag": "models/bert/ag", "imdb": "models/bert/imdb", "mr": "models/bert/mr",
+      "sst2": "models/bert/sst2", "yahoo": "models/bert/yahoo", "yelp": "models/bert/yelp",
+      "snli": "models/bert/snli", "mnli": "models/bert/mnli"
+    },
+    "cnn": {
+      "ag": "models/cnn/ag", "imdb": "models/cnn/imdb", "mr": "models/cnn/mr",
+      "sst2": "models/cnn/sst2", "yahoo": "models/cnn/yahoo", "yelp": "models/cnn/yelp"
+    },
+    "lstm": {
+      "ag": "models/lstm/ag", "imdb": "models/lstm/imdb", "mr": "models/lstm/mr",
+      "sst2": "models/lstm/sst2", "yahoo": "models/lstm/yahoo", "yelp": "models/lstm/yelp"
+    }
+  },
+  "experiment": {
+    "query_budget": 600,
+    "sample_size": 200,
+    "sample_mode": "random",
+    "sample_seed": 42,
+    "max_seq_length": 256,
+    "budget_checkpoints": ""
+  }
+}
